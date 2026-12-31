@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="QLSinhVien_DAL/QuanLySinhVien.DAL.csproj" />
+  <Project Path="QuanLySinhVien.BLL/QuanLySinhVien.BLL.csproj" Id="86d65ee1-333d-42ba-8365-4479320df966" />
+  <Project Path="QuanLySinhVienDepApp.GUI/QuanLySinhVien.GUI.csproj" Id="ef6b277f-627b-4bc0-b1ae-0087c915cc84" />
+</Solution>
